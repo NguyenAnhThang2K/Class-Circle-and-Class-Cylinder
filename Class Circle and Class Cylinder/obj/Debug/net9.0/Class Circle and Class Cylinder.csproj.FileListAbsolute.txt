@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\bin\Debug\net9.0\Class Circle and Class Cylinder.exe
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\bin\Debug\net9.0\Class Circle and Class Cylinder.deps.json
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\bin\Debug\net9.0\Class Circle and Class Cylinder.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\bin\Debug\net9.0\Class Circle and Class Cylinder.dll
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\bin\Debug\net9.0\Class Circle and Class Cylinder.pdb
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.dll
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\refint\Class Circle and Class Cylinder.dll
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.pdb
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\Class Circle and Class Cylinder.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Class Circle and Class Cylinder\Class Circle and Class Cylinder\obj\Debug\net9.0\ref\Class Circle and Class Cylinder.dll
